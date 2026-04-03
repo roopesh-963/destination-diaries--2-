@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Destination Diaries camper logo">
+  <defs>
+    <linearGradient id="sunGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f6c739"/>
+      <stop offset="100%" stop-color="#f07d2f"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" fill="#d9d9d9"/>
+
+  <circle cx="290" cy="255" r="130" fill="url(#sunGradient)"/>
+
+  <path d="M253 216 C320 214 360 213 408 214 C400 220 366 223 334 224 C304 225 276 224 253 223 Z" fill="#f3f3f3"/>
+  <path d="M244 236 C318 234 364 233 420 234 C411 242 370 245 336 246 C302 247 269 246 244 244 Z" fill="#f5f5f5"/>
+
+  <g fill="#020202">
+    <path d="M122 352 L138 292 L155 352 Z"/>
+    <path d="M95 356 L122 272 L147 356 Z"/>
+    <path d="M73 360 L103 250 L132 360 Z"/>
+    <path d="M146 360 L168 281 L190 360 Z"/>
+    <path d="M168 360 L196 268 L224 360 Z"/>
+  </g>
+
+  <g stroke="#141414" stroke-width="4" stroke-linejoin="round">
+    <path d="M176 344 C196 300 224 270 274 260 L373 260 C392 260 404 270 409 285 L418 334 C420 346 412 355 399 355 L178 355 C168 355 166 350 176 344 Z" fill="#f2f2f2"/>
+    <path d="M281 261 L338 229 C351 221 373 222 386 231 L421 256 C425 259 428 265 428 271 L428 304 L405 304 C401 288 392 277 375 273 L366 273 L275 273 L268 304 L223 304 C216 286 202 273 181 273 L174 273 C178 267 188 260 205 256 L246 247 Z" fill="#242424"/>
+    <path d="M292 267 L337 240 C345 235 358 236 366 242 L397 264 L399 268 Z" fill="#7b858a"/>
+    <path d="M242 286 L312 286 C319 286 325 291 325 297 L325 322 L237 322 L237 292 C237 289 239 286 242 286 Z" fill="#c9cdcf"/>
+    <path d="M194 287 L230 287 C234 287 237 290 237 294 L237 321 L188 321 L188 293 C188 290 191 287 194 287 Z" fill="#d8dbdd"/>
+    <path d="M326 289 L353 289 C359 289 364 294 364 300 L364 322 L326 322 Z" fill="#d3d6d8"/>
+    <rect x="240" y="271" width="102" height="12" rx="4" fill="#efefef"/>
+    <rect x="196" y="327" width="148" height="12" rx="6" fill="#fefefe"/>
+    <rect x="347" y="327" width="40" height="12" rx="6" fill="#fefefe"/>
+    <rect x="205" y="332" width="24" height="7" rx="3.5" fill="#1f1f1f"/>
+    <rect x="351" y="332" width="24" height="7" rx="3.5" fill="#1f1f1f"/>
+    <circle cx="222" cy="354" r="18" fill="#1f1f1f"/>
+    <circle cx="222" cy="354" r="8" fill="#6d6d6d"/>
+    <circle cx="361" cy="354" r="18" fill="#1f1f1f"/>
+    <circle cx="361" cy="354" r="8" fill="#6d6d6d"/>
+    <path d="M248 271 C250 253 272 240 296 241 C310 242 323 247 329 255 L329 271 Z" fill="#4d5358"/>
+  </g>
+
+  <ellipse cx="256" cy="394" rx="188" ry="16" fill="#030303"/>
+</svg>
